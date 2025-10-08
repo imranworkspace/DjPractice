@@ -1,8 +1,13 @@
 from django.contrib import admin
-from django.urls import path
-from api.views import CBV
+from django.urls import path,include
+from api.views import CRUD
+from rest_framework.routers import DefaultRouter
+
+router = DefaultRouter()
+router.register('studentapi',CRUD,basename='studentapi')
+
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('all/',CBV.as_view(),name='all'),
-    path('all/<int:pk>/',CBV.as_view(),name='all'),
+    path('',include(router.urls)),
+    path('auth/',include('rest_framework.urls'))
 ]
