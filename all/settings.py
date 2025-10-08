@@ -126,8 +126,8 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 REST_FRAMEWORK = {
     'DEFAULT_THROTTLE_RATES': {
-        'user': '5/minute',   # 5 requests per minute for logged-in users
-        'anon': '2/minute',   # 2 requests per minute for anonymous userse
+        'user': '15/minute',   # 5 requests per minute for logged-in users
+        'anon': '12/minute',   # 2 requests per minute for anonymous userse
         'cbv':'7/minute'
     }
 }
