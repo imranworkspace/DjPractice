@@ -49,6 +49,16 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
+    # FBV - add custom middleware view
+    # 'api.middleware.my_middlewareview'
+    # CBV - add custom middleware view
+    # 'api.middleware.MyClassBasedMiddleware'
+
+    # exception view
+    # 'api.middleware.MyExceptionMiddleware'
+
+    # for data manupulation we used process template view
+    'api.middleware.MyTemplateMiddleware'
 ]
 
 ROOT_URLCONF = 'all.urls'
